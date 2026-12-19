@@ -1,4 +1,4 @@
-@include('admin.layouts.components.ttd_pamong')
+@include('admin.layouts.components.ttd_pamong', ['pamong_ttd' => $pamong_ttd ?? []])
 <script>
     $(document).ready(function() {
         let _objParams = $('#tabeldata').DataTable().ajax.params()
